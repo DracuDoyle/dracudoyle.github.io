@@ -75,6 +75,10 @@
   color: var(--bg-primary);
 }
 
+.project-info h3 {
+  font-size: 1.3rem;
+}
+
 @media (max-width: 768px) {
   .project-item {
     flex-direction: column;
