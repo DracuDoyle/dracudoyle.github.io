@@ -9,7 +9,7 @@
 .stack-category {
   flex: 1 1 300px;
   min-width: 280px;
-  border: 1px solid var(--border-ghost);
+  border: 2px solid var(--border-ghost-elements);
   border-radius: 8px;
   padding: 1.5rem;
 }
