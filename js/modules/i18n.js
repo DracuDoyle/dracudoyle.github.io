@@ -1,4 +1,4 @@
-const translations = {
+export const translations = {
 
     en: {
         nav_about:           'About Me',
@@ -24,7 +24,7 @@ const translations = {
         calia_description:   'Mobile app for non-verbal children with ASD (ages 6-12), designed to support communication, learning, and self-regulation through AI-powered pictogram systems, adaptive exercises, and emotional feedback tools.',
         project_btn:         'View Project',
         contact_title:       'Contact',
-        contact_description: 'Open to opportunities and collaborations. Feel free to reach out.',
+        contact_description: 'Open to opportunities and collaborations. Feel free to reach out. 👻',
     },
 
     es: {
@@ -40,7 +40,7 @@ const translations = {
         stack_data:          'Datos & Bases de Datos',
         stack_analysis:      'Análisis & ETL',
         stack_databases:     'Bases de Datos',
-        stack_cloud:         'Cloud & DevOps',
+        stack_cloud:         'Nube & DevOps',
         stack_cloud_label:   'Nube',
         stack_tools:         'Herramientas',
         stack_networking:    'Redes & Servidores',
@@ -51,7 +51,7 @@ const translations = {
         calia_description:   'App móvil para niños no verbales con TEA (6-12 años), diseñada para apoyar la comunicación, el aprendizaje y la autorregulación mediante sistemas de pictogramas con IA, ejercicios adaptativos y herramientas de retroalimentación emocional.',
         project_btn:         'Ver Proyecto',
         contact_title:       'Contacto',
-        contact_description: 'Abierto a oportunidades y colaboraciones. No dudes en contactarme.',
+        contact_description: 'Abierto a oportunidades y colaboraciones. No dudes en contactarme. 👻',
     }
 
 };
