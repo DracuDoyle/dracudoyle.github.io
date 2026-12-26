@@ -9,6 +9,10 @@ section {
   border-bottom: 2px solid var(--border-ghost);
 }
 
+section:first-child {
+  padding-top: 1rem;
+}
+
 section:last-child {
   border-bottom: none;
 }

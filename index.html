@@ -8,6 +8,30 @@
 
     <title>Bayron Fregoso (DracuDoyle)</title>
 
+    <meta name="description" content="Informatics Engineer with hands-on experience in software development, data analysis, databases, cloud computing, and network systems & servers.">
+    <meta name="author" content="Bayron Fregoso">
+
+    <!-- Vista previa al compartir el enlace (LinkedIn, WhatsApp, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dracudoyle.github.io/">
+    <meta property="og:title" content="Bayron Fregoso (DracuDoyle)">
+    <meta property="og:description" content="Informatics Engineer · Software development, data, cloud and networking.">
+    <meta property="og:image" content="https://dracudoyle.github.io/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Aplica el tema guardado antes de dibujar la página, para que no parpadee -->
+    <script>
+        try {
+            if( localStorage.getItem( 'theme' ) === 'light' ) {
+                document.documentElement.classList.add( 'light' );
+            }
+        } catch( error ) {}
+    </script>
+
     <link rel="stylesheet" href="css/styles.css">
 
 </head>
@@ -30,19 +54,23 @@
                 <li> <a href="#contact" data-i18n="nav_contact" >Contact</a> </li>
             </ul>
 
-            <button id="theme-toggle" aria-label="Theme">
-                <span id="theme-icon">☀</span>
-            </button>
+            <div class="nav-buttons">
 
-            <button id="lang-toggle" aria-label="Change language">
-                <span id="lang-icon">ES</span>
-            </button>
+                <button id="theme-toggle" aria-label="Theme">
+                    <span id="theme-icon">☀</span>
+                </button>
 
-            <button id="menu-toggle" aria-label="Menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+                <button id="lang-toggle" aria-label="Change language">
+                    <span id="lang-icon">ES</span>
+                </button>
+
+                <button id="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
 
         </nav>
     </header>
@@ -57,7 +85,7 @@
             
             <div>
                 <h2 data-i18n="about_title" >Pleased to meet you, I'm<span class="highlight"> Bayron Fregoso</span></h2>
-                <p data-i18n="about_description">Computer Systems Engineer with hands-on experience in software development, data analysis, databases, cloud computing, and network systems & servers.</p>
+                <p data-i18n="about_description">Informatics Engineer with hands-on experience in software development, data analysis, databases, cloud computing, and network systems & servers.</p>
             </div>
 
             <div>
@@ -73,27 +101,28 @@
                         <span class="stack-sublabel" data-i18n="stack_languages" >Languages</span>
                         <div class="stack-icons">
 
-                            <div class="stack-icon">                    
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="52" height="52" /><span>Java</span>
+                            <div class="stack-icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="52" height="52" alt="" />
+                                <span>Java</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="52" height="52" alt="" />
                                 <span>C</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="52" height="52" alt="" />
                                 <span>C++</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="52" height="52" alt="" />
                                 <span>Python</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="52" height="52" alt="" />
                                 <span>JavaScript</span>
                             </div>
 
@@ -103,12 +132,12 @@
                         <div class="stack-icons">
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="52" height="52" alt="" />
                                 <span>FastAPI</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="52" height="52" alt="" />
                                 <span>React / React Native</span>
                             </div>
 
@@ -124,17 +153,17 @@
                         <div class="stack-icons">
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="52" height="52" class="icon-adapt" alt="" />
                                 <span>Pandas</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="52" height="52" alt="" />
                                 <span>NumPy</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="52" height="52" alt="" />
                                 <span>Matplotlib</span>
                             </div>
 
@@ -144,17 +173,17 @@
                         <div class="stack-icons">
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="52" height="52" alt="" />
                                 <span>PostgreSQL</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="52" height="52" alt="" />
                                 <span>Oracle DB</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="52" height="52" alt="" />
                                 <span>MongoDB</span>
                             </div>
 
@@ -170,17 +199,17 @@
                         <div class="stack-icons">
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg" width="52" height="52" alt="" />
                                 <span>AWS</span>
                             </div>
                             
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/digitalocean/digitalocean-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/digitalocean/digitalocean-original.svg" width="52" height="52" alt="" />
                                 <span>DigitalOcean</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="52" height="52" alt="" />
                                 <span>Supabase</span>
                             </div>
                         
@@ -190,17 +219,17 @@
                         <div class="stack-icons">
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="52" height="52" alt="" />
                                 <span>Docker</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="52" height="52" class="icon-adapt" alt="" />
                                 <span>GitHub / Git / GitHub Actions</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="52" height="52" alt="" />
                                 <span>Postman</span>
                             </div>
 
@@ -216,17 +245,17 @@
                         <div class="stack-icons">
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="52" height="52" alt="" />
                                 <span>Linux</span>
                             </div>
 
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" width="52" height="52" alt="" />
                                 <span>Debian</span>
                             </div>
                             
                             <div class="stack-icon">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg" width="52" height="52" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg" width="52" height="52" alt="" />
                                 <span>Apache Server</span>
                             </div>
 
@@ -252,7 +281,7 @@
                 <div class="project-item">
 
                     <div class="project-card">
-                        <img src="./assets/images/CALIA.jpg" alt="Foto del proyecto" class="project-img" />
+                        <img src="./assets/images/CALIA.jpg" alt="CALIA logo" class="project-img" />
                         <div class="project-info">
                             <h3>CALIA</h3>
                             <p data-i18n="calia_acronym" >Communication, Autoregulation, Learning, Intelligent Adaptive system.</p>
@@ -266,22 +295,32 @@
                             <div class="stack-icons">
 
                                 <div class="stack-icon">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" />
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="" />
                                     <span>React Native</span>
                                 </div>
 
                                 <div class="stack-icon">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="40" height="40" />
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="40" height="40" class="icon-adapt" alt="" />
+                                    <span>Expo</span>
+                                </div>
+
+                                <div class="stack-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="" />
                                     <span>FastAPI</span>
                                 </div>
 
                                 <div class="stack-icon">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" />
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="" />
+                                    <span>scikit-learn</span>
+                                </div>
+
+                                <div class="stack-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="" />
                                     <span>PostgreSQL</span>
                                 </div>
 
                                 <div class="stack-icon">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="40" height="40" />
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="40" height="40" alt="" />
                                     <span>Supabase</span>
                                 </div>
 
@@ -309,7 +348,7 @@
             <div class="contact-grid">
 
                 <a class="contact-card" href="https://www.linkedin.com/in/juan-bayron-fregoso-rivera" target="_blank" rel="noopener noreferrer">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" />
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="" />
                     <div>
                         <span class="contact-label">LinkedIn</span>
                         <span class="contact-sub">Bayron Fregoso</span>
@@ -317,21 +356,23 @@
                 </a>
 
                 <a class="contact-card" href="https://github.com/DracuDoyle" target="_blank" rel="noopener noreferrer">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="36" height="36" />
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="36" height="36" class="icon-adapt" alt="" />
                     <div>
                         <span class="contact-label">GitHub</span>
                         <span class="contact-sub">DracuDoyle</span>
                     </div>
                 </a>
 
-                <a class="contact-card" id="email-card" href="#" >
-                    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" />
-                    <div>
-                        <span class="contact-label">Email</span>
-                        <span class="contact-sub" id="email-text">———</span>
-                    </div>
+                <div class="contact-card" id="email-card">
+                    <a class="contact-card-link" id="email-link" href="#">
+                        <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="" />
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <span class="contact-sub" id="email-text">———</span>
+                        </div>
+                    </a>
                     <button id="copy-btn" aria-label="Copy email">⧉</button>
-                </a>
+                </div>
 
             </div>
         
@@ -339,6 +380,12 @@
     
 
     </main>
+
+
+
+    <footer>
+        <p>© 2026 Bayron Fregoso · DracuDoyle</p>
+    </footer>
 
     <script type="module" src="js/scripts.js"></script>
 

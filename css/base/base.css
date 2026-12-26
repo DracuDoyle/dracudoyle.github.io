@@ -42,3 +42,13 @@ body {
   line-height: 1.75;
   min-height: 100vh;
 }
+
+/* Íconos oscuros (GitHub, Pandas, Expo): en el tema oscuro se invierten
+   para que se vean claros; hue-rotate conserva los colores de acento */
+.icon-adapt {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+:root.light .icon-adapt {
+  filter: none;
+}
